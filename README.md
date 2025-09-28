@@ -12,9 +12,8 @@ Projeto simples feito em **React.js** para treinar o uso de **estados (useState)
 ---
 
 ## 📂 Estrutura do Projeto
-
 src/
-├── App.jsx # Componente principal que gerencia a lista de usuários
-├── Form.jsx # Formulário para cadastrar novos usuários
-├── Card.jsx # Exibe os dados de cada usuário em formato de card
-├── App.css # Estilos globais
+- ├── App.jsx # Componente principal que gerencia a lista de usuários
+- ├── Form.jsx # Formulário para cadastrar novos usuários
+- ├── Card.jsx # Exibe os dados de cada usuário em formato de card
+- ├── App.css # Estilos globais
