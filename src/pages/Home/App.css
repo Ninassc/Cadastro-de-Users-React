@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding-top: 100px;
+    padding-bottom: 40px;
+}
+
+h1 {
+    color: #fff;
+    font-size: 32px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: blue;
+    max-width: 60%;
+    height: 50vh;
+    border-radius: 10px;
+    padding: 20px 20px;
+    background-color: #2D2E4D;
+    width: 500px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+form input {
+    border: 1px solid #4e456c;
+    border-radius: 30px;
+    height: 40px;
+    background-color: #363653;
+    font-size: 16px;
+    padding-left: 10px;
+    outline: none;
+    padding-right: 10px;
+    color: #fff;
+}
+
+form button {
+    border-radius: 30px;
+    background-color: #8b8ae1;
+    height: 40px;
+    border: none;
+    font: bold;
+    cursor: pointer;
+    color: #fff;
+    font-size: 14px;
+    transition: 0.4s ease;
+}
+
+form button:hover {
+    opacity: 0.8;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 60%;
+    width: 500px;
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2e2d4e;
+    padding: 20px 10px 20px 10px;
+    border-radius: 10px;
+}
+
+.card button {
+    width: 40px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.card button:hover {
+    opacity: 0.5;
+}
+
+.card p {
+    color: #fff;
+    font-weight: bold;
+}
+
+.card p span {
+    font-weight: normal;
+    padding-left: 2px;
+}
+
+.card button svg {
+    width: 80%;
+    height: 80%;
+    color: #fff;
+}
+
